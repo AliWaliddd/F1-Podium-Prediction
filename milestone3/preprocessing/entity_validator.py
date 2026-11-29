@@ -109,6 +109,16 @@ class EntityValidator:
                     continue
                 if mention in {'driver', 'constructor', 'team', 'circuit', 'race', 'grand prix'}:
                     continue
+                # Slot-only updates can refer to another recognized entity
+                # (e.g. 'What about Silverstone?' in a driver/circuit query).
+                other_kinds = {ref.type for ref in extraction.entities.values()
+                               if isinstance(ref, EntityRef) and ref.type != _SLOT_TYPES[slot]}
+                other_kinds.update(c.type for issue in issues for c in issue.candidates
+                                   if c.type != _SLOT_TYPES[slot])
+                if any(self.catalog.lookup(kind, mention) for kind in other_kinds):
+                    continue
+                if 'race' in extraction.entities and slot != 'race' and self.catalog.lookup(EntityType.RACE, mention):
+                    continue
                 issues.append(self._unknown(slot, mention, season))
                 break
         # Add suggestions to previously recognized unresolved names as well.

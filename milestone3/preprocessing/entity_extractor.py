@@ -24,8 +24,12 @@ _COMMON = {'and', 'the', 'for', 'in', 'at', 'to', 'on', 'of', 'or', 'as', 'is', 
 # Only explicitly supplied numerical values are extracted. Derived flags and
 # historical feature calculation belong to the original prediction pipeline.
 _FEATURES = {
-    'grid_position': r'grid(?: position)?|starting (?:grid |position|place)|start(?:ing|s)? from',
+    'grid_position': r'grid(?: position)?|starting (?:grid|position|place)|start(?:ing|s)? from|lines? up(?: in)?|line[ds] up(?: in)?|starts? in|starting in',
     'qualifying_position': r'qualifying(?: position)?|qualified|qualifies',
+    'grid_zero_flag': r'grid zero flag',
+    'qualifying_missing_flag': r'qualifying missing flag',
+    'driver_standings_missing_flag': r'driver standings missing flag',
+    'constructor_standings_missing_flag': r'constructor standings missing flag',
     'driver_previous_races': r'driver previous races|driver prior races|previous races',
     'driver_previous_podiums': r'driver previous podiums|driver prior podiums|previous podiums',
     'driver_historical_podium_rate': r'driver historical podium rate|career podium rate|driver career podium rate',
@@ -118,7 +122,7 @@ class EntityExtractor:
 
     @staticmethod
     def _feature_pattern(alias):
-        return rf'\b(?:{alias})\s*(?:is\s+|of\s+|at\s+|=\s*|:\s*)?p?([+-]?\d+(?:\.\d+)?)\s*(%)?(?!\w|\.\d)'
+        return rf'\b(?:{alias})\s*(?:is\s+|of\s+|at\s+|=\s*|:\s*)?p?([+-]?\d+(?:\.\d+)?)\s*(?:st|nd|rd|th)?\s*(%)?(?!\w|\.\d)'
 
     @staticmethod
     def _prediction_features(text, issues):
@@ -140,6 +144,20 @@ class EntityExtractor:
                         continue
                     val /= 100
                 values.append(int(val) if val.is_integer() else val)
+            if key in ('grid_position', 'qualifying_position'):
+                # Position words are interpreted only after explicit feature
+                # wording. Qualifying pole does not imply the actual grid.
+                ordinal = {'pole': 1, 'first': 1, 'second': 2, 'third': 3,
+                           'fourth': 4, 'fifth': 5, 'sixth': 6, 'seventh': 7,
+                           'eighth': 8, 'ninth': 9, 'tenth': 10,
+                           'eleventh': 11, 'twelfth': 12, 'thirteenth': 13,
+                           'fourteenth': 14, 'fifteenth': 15, 'sixteenth': 16,
+                           'seventeenth': 17, 'eighteenth': 18, 'nineteenth': 19,
+                           'twentieth': 20}
+                alternatives = '|'.join(ordinal)
+                pattern = rf'\b(?:{alias})\s*(?:is\s+|of\s+|at\s+|the\s+)?({alternatives})\b'
+                for match in re.finditer(pattern, text):
+                    values.append(ordinal[match.group(1)])
             if len(set(values)) > 1:
                 issues.append(EntityIssue(key, EntityIssueType.INVALID, message='Conflicting feature values.'))
             elif values:
@@ -169,6 +187,16 @@ class EntityExtractor:
         if 'race' in slots and races:
             explicit = [m for m in races if m.text.endswith((' grand prix',' gp'))]
             races = explicit or races
+        # A shorter location alias inside a full driver name is not a
+        # location mention (George Russell vs Prince George Circuit).
+        if 'driver' in slots:
+            full_drivers = [m for m in self._mentions(EntityType.DRIVER, words)
+                            if any(normalize_alias(r.name) == m.text for r in m.refs)]
+            def inside_driver(m):
+                return any(d.start <= m.start and m.end <= d.end
+                           and d.end-d.start > m.end-m.start for d in full_drivers)
+            races = [m for m in races if not inside_driver(m)]
+            circuits = [m for m in circuits if not inside_driver(m)]
         locations = races + circuits
         teams = self._mentions(EntityType.CONSTRUCTOR, words) if 'constructor' in slots else []
         # An explicit team phrase (e.g. at McLaren) takes precedence over a
