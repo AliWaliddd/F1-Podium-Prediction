@@ -17,6 +17,7 @@ from .optimized_classifier import (
 from .pipeline import Classifier, PreprocessingPipeline
 from .schemas import ClassificationMethod, ClassificationResult, ClassificationStatus
 from .text_normalizer import normalize_text
+from .semantic_guards import unsupported_prediction
 
 MIN_SCORE = 0.65
 MIN_MARGIN = 0.12
@@ -29,11 +30,15 @@ _SCOPE_PATTERNS = tuple((re.compile(pattern), reason) for pattern, reason in (
     (r'\b(?:tyre|tire) (?:strategy|choice|selection|wear|degradation)\b|\b(?:which|what) compound\b|\bcompound\b.{0,80}\bstint\b|\b(?:soft|medium|hard) (?:tyres?|tires?)\b', 'Tyre compounds and stint strategy are not in the supported data.'),
     (r'\b(?:team radio|radio (?:message|conversation|communication|transcript|recording|chatter)s?)\b|\bwhat did\b.{0,100}\b(?:race engineer|team radio)\b.{0,40}\b(?:say|tell)\b', 'Radio transcripts are unavailable.'),
     (r'\b(?:cost cap|development budget|team budget|financial statements?|operating costs?)\b|\b(?:spend|spent|spending|cost|costs)\b.{0,100}\b(?:engine development|car development|development programme|development program)\b', 'Team financial and development spending data are unavailable.'),
+    (r'\b(?:homework|medical diagnosis|symptoms of|chemical formula|distance (?:to|from) the moon|boiling point of|square root of|capital cities|how to install|film recommendations|movie plot|song lyrics|lyrics to a song)\b', 'Question is outside the supported Formula 1 domain.'),
     (r'\b(?:phases of the moon|moon (?:has|have) phases|lunar phases|solar eclipse|photosynthesis|periodic table)\b', 'Question is outside the Formula 1 domain.'),
 ))
 
 
 def unsupported_topic(message: str) -> str | None:
+    prediction = unsupported_prediction(message)
+    if prediction:
+        return prediction
     text = normalize_text(message)
     return next((reason for pattern, reason in _SCOPE_PATTERNS if pattern.search(text)), None)
 

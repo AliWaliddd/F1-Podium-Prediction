@@ -21,6 +21,7 @@ from .schemas import (
     PreprocessingResult, ProcessingStatus,
 )
 from .text_normalizer import normalize_text
+from .semantic_guards import filter_issues, unsupported_prediction
 
 
 class Classifier(Protocol):
@@ -55,7 +56,12 @@ class PreprocessingPipeline:
         No cache is retained in this object. Prediction feature values are taken
         only from this message; defaults and form state belong to integration.
         """
-        classification = self.classifier.classify(message)
+        unsupported = unsupported_prediction(message)
+        if unsupported:
+            classification = ClassificationResult(ClassificationMethod.RULE_BASED,
+                ClassificationStatus.CLASSIFIED, Intent.OUT_OF_SCOPE, reason=unsupported)
+        else:
+            classification = self.classifier.classify(message)
         intent = classification.intent
         follow_up = classification.status == ClassificationStatus.FOLLOW_UP
         if follow_up:
@@ -111,6 +117,10 @@ class PreprocessingPipeline:
                                        intent=intent, classification=classification,
                                        clarification='Which detail of the previous question would you like to change?')
         validated = self.validator.validate(intent, replace(explicit, entities=merged, issues=tuple(issues)))
+        extra_issues = filter_issues(message, intent, self.extractor, validated.entities,
+                                     follow_up=follow_up)
+        if extra_issues:
+            validated = replace(validated, issues=validated.issues + extra_issues)
         status = (ProcessingStatus.NEEDS_CLARIFICATION if validated.issues else
                   ProcessingStatus.PREDICTION if definition.route == Route.PREDICTION else ProcessingStatus.READY)
         return PreprocessingResult(status=status, intent=intent, entities=validated.entities,
