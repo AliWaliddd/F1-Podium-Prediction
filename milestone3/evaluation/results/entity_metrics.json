@@ -1,0 +1,10 @@
+{
+  "n": 24,
+  "entities_accuracy": 0.9583333333333334,
+  "issues_accuracy": 0.9583333333333334,
+  "clarification_accuracy": 1.0,
+  "features_accuracy": 1.0,
+  "slot_accuracy": 0.9811320754716981,
+  "full_case_accuracy": 0.9583333333333334,
+  "methodology": "Gold intent supplied; exact entity dictionaries including explicit null endpoints, issue slot/type sets, and prediction features. No classifier or session cache."
+}

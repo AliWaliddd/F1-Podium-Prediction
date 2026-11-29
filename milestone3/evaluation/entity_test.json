@@ -1,0 +1,303 @@
+[
+  {
+    "id": "ENT-001",
+    "question": "How many points did Jenson Button score in 2011?",
+    "intent": "DRIVER_SEASON_PERFORMANCE",
+    "expected_entities": {
+      "driver": 18,
+      "season": 2011
+    },
+    "expected_issues": [],
+    "expected_prediction_features": {}
+  },
+  {
+    "id": "ENT-002",
+    "question": "Podiums for Kimi Raikkonen in 2008?",
+    "intent": "DRIVER_SEASON_PODIUMS",
+    "expected_entities": {
+      "driver": 8,
+      "season": 2008
+    },
+    "expected_issues": [],
+    "expected_prediction_features": {}
+  },
+  {
+    "id": "ENT-003",
+    "question": "How many podiums did Hülkenberg get in 2024?",
+    "intent": "DRIVER_SEASON_PODIUMS",
+    "expected_entities": {
+      "driver": 807,
+      "season": 2024
+    },
+    "expected_issues": [],
+    "expected_prediction_features": {}
+  },
+  {
+    "id": "ENT-004",
+    "question": "How many wins did Lewis Hamilton record in 2015?",
+    "intent": "DRIVER_SEASON_PERFORMANCE",
+    "expected_entities": {
+      "driver": 1,
+      "season": 2015
+    },
+    "expected_issues": [],
+    "expected_prediction_features": {}
+  },
+  {
+    "id": "ENT-005",
+    "question": "Wins for Fernando Alonso at Suzuka before 2014?",
+    "intent": "DRIVER_CIRCUIT_WINS",
+    "expected_entities": {
+      "driver": 4,
+      "circuit": 22,
+      "start_year": null,
+      "end_year": 2013
+    },
+    "expected_issues": [],
+    "expected_prediction_features": {}
+  },
+  {
+    "id": "ENT-006",
+    "question": "How many wins did Jenson Button have at Interlagos from 2005 to 2012?",
+    "intent": "DRIVER_CIRCUIT_WINS",
+    "expected_entities": {
+      "driver": 18,
+      "circuit": 18,
+      "start_year": 2005,
+      "end_year": 2012
+    },
+    "expected_issues": [],
+    "expected_prediction_features": {}
+  },
+  {
+    "id": "ENT-007",
+    "question": "Wins for Ayrton Senna at Monte-Carlo?",
+    "intent": "DRIVER_CIRCUIT_WINS",
+    "expected_entities": {
+      "driver": 102,
+      "circuit": 6
+    },
+    "expected_issues": [],
+    "expected_prediction_features": {}
+  },
+  {
+    "id": "ENT-008",
+    "question": "Reliability of redbull between 2011 and 2013?",
+    "intent": "CONSTRUCTOR_RELIABILITY",
+    "expected_entities": {
+      "constructor": 9,
+      "start_year": 2011,
+      "end_year": 2013
+    },
+    "expected_issues": [],
+    "expected_prediction_features": {}
+  },
+  {
+    "id": "ENT-009",
+    "question": "How reliable was Mercedes AMG in 2016?",
+    "intent": "CONSTRUCTOR_RELIABILITY",
+    "expected_entities": {
+      "constructor": 131,
+      "start_year": 2016,
+      "end_year": 2016
+    },
+    "expected_issues": [],
+    "expected_prediction_features": {}
+  },
+  {
+    "id": "ENT-010",
+    "question": "Reliability of Alpine since 2021?",
+    "intent": "CONSTRUCTOR_RELIABILITY",
+    "expected_entities": {
+      "constructor": 214,
+      "start_year": 2021,
+      "end_year": null
+    },
+    "expected_issues": [],
+    "expected_prediction_features": {}
+  },
+  {
+    "id": "ENT-011",
+    "question": "Compare Mika Häkkinen and David Coulthard at McLaren.",
+    "intent": "TEAMMATE_COMPARISON",
+    "expected_entities": {
+      "driver": 57,
+      "second_driver": 14,
+      "constructor": 1
+    },
+    "expected_issues": [],
+    "expected_prediction_features": {}
+  },
+  {
+    "id": "ENT-012",
+    "question": "Compare Mark Webber and Sebastian Vettel from 2010 to 2012.",
+    "intent": "TEAMMATE_COMPARISON",
+    "expected_entities": {
+      "driver": 17,
+      "second_driver": 20,
+      "start_year": 2010,
+      "end_year": 2012
+    },
+    "expected_issues": [],
+    "expected_prediction_features": {}
+  },
+  {
+    "id": "ENT-013",
+    "question": "Who won the 2018 Singapore GP?",
+    "intent": "RACE_PODIUM",
+    "expected_entities": {
+      "race": 1003,
+      "season": 2018
+    },
+    "expected_issues": [],
+    "expected_prediction_features": {}
+  },
+  {
+    "id": "ENT-014",
+    "question": "Who gained the most places at the 2022 Austrian Grand Prix?",
+    "intent": "GRID_POSITION_GAINS",
+    "expected_entities": {
+      "race": 1084,
+      "season": 2022
+    },
+    "expected_issues": [],
+    "expected_prediction_features": {}
+  },
+  {
+    "id": "ENT-015",
+    "question": "Fastest pit stop at the 2024 Bahrain GP?",
+    "intent": "FASTEST_PIT_STOP",
+    "expected_entities": {
+      "race": 1121,
+      "season": 2024
+    },
+    "expected_issues": [],
+    "expected_prediction_features": {}
+  },
+  {
+    "id": "ENT-016",
+    "question": "List drivers in 1963.",
+    "intent": "SEASON_DRIVERS",
+    "expected_entities": {
+      "season": 1963
+    },
+    "expected_issues": [],
+    "expected_prediction_features": {}
+  },
+  {
+    "id": "ENT-017",
+    "question": "Poles for Sergio Perez in 2023?",
+    "intent": "DRIVER_POLE_POSITIONS",
+    "expected_entities": {
+      "driver": 815,
+      "season": 2023
+    },
+    "expected_issues": [],
+    "expected_prediction_features": {}
+  },
+  {
+    "id": "ENT-018",
+    "question": "Predict Carlos Sainz at the 2024 Spanish GP with grid 4.",
+    "intent": "PODIUM_PREDICTION",
+    "expected_entities": {
+      "driver": 832,
+      "race": 1130,
+      "season": 2024
+    },
+    "expected_issues": [],
+    "expected_prediction_features": {
+      "grid_position": 4
+    }
+  },
+  {
+    "id": "ENT-019",
+    "question": "How many podiums did Rosberg get in 1985?",
+    "intent": "DRIVER_SEASON_PODIUMS",
+    "expected_entities": {
+      "season": 1985
+    },
+    "expected_issues": [
+      {
+        "slot": "driver",
+        "type": "AMBIGUOUS"
+      }
+    ],
+    "expected_prediction_features": {}
+  },
+  {
+    "id": "ENT-020",
+    "question": "How many wins did Verstappen get in 2023?",
+    "intent": "DRIVER_SEASON_PERFORMANCE",
+    "expected_entities": {
+      "season": 2023
+    },
+    "expected_issues": [
+      {
+        "slot": "driver",
+        "type": "AMBIGUOUS"
+      }
+    ],
+    "expected_prediction_features": {}
+  },
+  {
+    "id": "ENT-021",
+    "question": "How many podiums did Gasly get?",
+    "intent": "DRIVER_SEASON_PODIUMS",
+    "expected_entities": {
+      "driver": 842
+    },
+    "expected_issues": [
+      {
+        "slot": "season",
+        "type": "MISSING"
+      }
+    ],
+    "expected_prediction_features": {}
+  },
+  {
+    "id": "ENT-022",
+    "question": "How many points did the driver score in 2008?",
+    "intent": "DRIVER_SEASON_PERFORMANCE",
+    "expected_entities": {
+      "season": 2008
+    },
+    "expected_issues": [
+      {
+        "slot": "driver",
+        "type": "MISSING"
+      }
+    ],
+    "expected_prediction_features": {}
+  },
+  {
+    "id": "ENT-023",
+    "question": "How many podiums did Ricciardoo get in 2018?",
+    "intent": "DRIVER_SEASON_PODIUMS",
+    "expected_entities": {
+      "season": 2018
+    },
+    "expected_issues": [
+      {
+        "slot": "driver",
+        "type": "UNRECOGNIZED"
+      }
+    ],
+    "expected_prediction_features": {}
+  },
+  {
+    "id": "ENT-024",
+    "question": "How reliable was Williams from 2022 to 2018?",
+    "intent": "CONSTRUCTOR_RELIABILITY",
+    "expected_entities": {
+      "constructor": 3,
+      "end_year": 2018
+    },
+    "expected_issues": [
+      {
+        "slot": "start_year",
+        "type": "INVALID"
+      }
+    ],
+    "expected_prediction_features": {}
+  }
+]

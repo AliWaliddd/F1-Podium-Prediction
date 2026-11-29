@@ -1,0 +1,17 @@
+# Local credentials and environment files
+.env
+.env.*
+!.env.example
+!*.example.env
+config.txt
+.streamlit/secrets.toml
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+# macOS
+.DS_Store
+__MACOSX/

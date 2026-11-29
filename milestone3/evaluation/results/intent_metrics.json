@@ -1,0 +1,449 @@
+{
+  "methodology": "Development-only threshold grid search; strict accuracy counts abstentions as incorrect. Test results are comparison only, not used to tune thresholds.",
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "dataset_sha256": {
+    "intent_dev.csv": "3799db88d0a7dd08609830877ca16f4de0a9746a6cb82ee1fc5f898df37874fb",
+    "intent_test.csv": "d49f44f1e52dcb428d45a8ff8a51807765af668c909b217d4a95d6ab02372b4c",
+    "intent_examples.json": "8f49520b59665d460cfa9b6a50e830bd399149a5840b35d460c58ae6936b3d26"
+  },
+  "development": {
+    "rule_based": {
+      "n": 36,
+      "correct": 25,
+      "accuracy": 0.6944444444444444,
+      "macro_precision": 0.861111111111111,
+      "macro_recall": 0.6944444444444443,
+      "macro_f1": 0.7444444444444445,
+      "coverage": 0.75,
+      "clarification_rate": 0.25,
+      "accepted_accuracy": 0.9259259259259259,
+      "wrong_classifications": 2,
+      "per_intent": {
+        "DRIVER_SEASON_PERFORMANCE": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 3.0
+        },
+        "DRIVER_SEASON_PODIUMS": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 3.0
+        },
+        "DRIVER_CIRCUIT_WINS": {
+          "precision": 0.6666666666666666,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.6666666666666666,
+          "support": 3.0
+        },
+        "CONSTRUCTOR_RELIABILITY": {
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.8,
+          "support": 3.0
+        },
+        "TEAMMATE_COMPARISON": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 3.0
+        },
+        "RACE_PODIUM": {
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "f1-score": 0.5,
+          "support": 3.0
+        },
+        "DRIVER_POLE_POSITIONS": {
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.8,
+          "support": 3.0
+        },
+        "GRID_POSITION_GAINS": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 3.0
+        },
+        "FASTEST_PIT_STOP": {
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "f1-score": 0.5,
+          "support": 3.0
+        },
+        "SEASON_DRIVERS": {
+          "precision": 0.6666666666666666,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.6666666666666666,
+          "support": 3.0
+        },
+        "PODIUM_PREDICTION": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 3.0
+        },
+        "OUT_OF_SCOPE": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 3.0
+        }
+      }
+    },
+    "embedding_baseline": {
+      "n": 36,
+      "correct": 10,
+      "accuracy": 0.2777777777777778,
+      "macro_precision": 0.4166666666666667,
+      "macro_recall": 0.27777777777777773,
+      "macro_f1": 0.3142857142857143,
+      "coverage": 0.4444444444444444,
+      "clarification_rate": 0.5555555555555556,
+      "accepted_accuracy": 0.625,
+      "wrong_classifications": 6,
+      "per_intent": {
+        "DRIVER_SEASON_PERFORMANCE": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 3.0
+        },
+        "DRIVER_SEASON_PODIUMS": {
+          "precision": 0.5,
+          "recall": 0.3333333333333333,
+          "f1-score": 0.4,
+          "support": 3.0
+        },
+        "DRIVER_CIRCUIT_WINS": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 3.0
+        },
+        "CONSTRUCTOR_RELIABILITY": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 3.0
+        },
+        "TEAMMATE_COMPARISON": {
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "f1-score": 0.5,
+          "support": 3.0
+        },
+        "RACE_PODIUM": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 3.0
+        },
+        "DRIVER_POLE_POSITIONS": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 3.0
+        },
+        "GRID_POSITION_GAINS": {
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "f1-score": 0.5,
+          "support": 3.0
+        },
+        "FASTEST_PIT_STOP": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 3.0
+        },
+        "SEASON_DRIVERS": {
+          "precision": 0.5,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.5714285714285714,
+          "support": 3.0
+        },
+        "PODIUM_PREDICTION": {
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.8,
+          "support": 3.0
+        },
+        "OUT_OF_SCOPE": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 3.0
+        }
+      }
+    },
+    "embedding_calibrated": {
+      "n": 36,
+      "correct": 17,
+      "accuracy": 0.4722222222222222,
+      "macro_precision": 0.48214285714285715,
+      "macro_recall": 0.47222222222222215,
+      "macro_f1": 0.44722222222222224,
+      "coverage": 0.9166666666666666,
+      "clarification_rate": 0.08333333333333333,
+      "accepted_accuracy": 0.5151515151515151,
+      "wrong_classifications": 16,
+      "per_intent": {
+        "DRIVER_SEASON_PERFORMANCE": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 3.0
+        },
+        "DRIVER_SEASON_PODIUMS": {
+          "precision": 0.2857142857142857,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.4,
+          "support": 3.0
+        },
+        "DRIVER_CIRCUIT_WINS": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 3.0
+        },
+        "CONSTRUCTOR_RELIABILITY": {
+          "precision": 0.6666666666666666,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.6666666666666666,
+          "support": 3.0
+        },
+        "TEAMMATE_COMPARISON": {
+          "precision": 0.5,
+          "recall": 0.3333333333333333,
+          "f1-score": 0.4,
+          "support": 3.0
+        },
+        "RACE_PODIUM": {
+          "precision": 0.3333333333333333,
+          "recall": 0.3333333333333333,
+          "f1-score": 0.3333333333333333,
+          "support": 3.0
+        },
+        "DRIVER_POLE_POSITIONS": {
+          "precision": 0.5,
+          "recall": 0.3333333333333333,
+          "f1-score": 0.4,
+          "support": 3.0
+        },
+        "GRID_POSITION_GAINS": {
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "f1-score": 0.5,
+          "support": 3.0
+        },
+        "FASTEST_PIT_STOP": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 3.0
+        },
+        "SEASON_DRIVERS": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1-score": 0.6666666666666666,
+          "support": 3.0
+        },
+        "PODIUM_PREDICTION": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 3.0
+        },
+        "OUT_OF_SCOPE": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 3.0
+        }
+      }
+    }
+  },
+  "thresholds": {
+    "min_score": 0.35,
+    "min_margin": 0.0
+  },
+  "test": {
+    "rule_based": {
+      "n": 60,
+      "correct": 32,
+      "accuracy": 0.5333333333333333,
+      "macro_precision": 0.9583333333333334,
+      "macro_recall": 0.5333333333333333,
+      "macro_f1": 0.6511243386243385,
+      "coverage": 0.5666666666666667,
+      "clarification_rate": 0.43333333333333335,
+      "accepted_accuracy": 0.9411764705882353,
+      "wrong_classifications": 2,
+      "per_intent": {
+        "DRIVER_SEASON_PERFORMANCE": {
+          "precision": 0.75,
+          "recall": 0.6,
+          "f1-score": 0.6666666666666666,
+          "support": 5.0
+        },
+        "DRIVER_SEASON_PODIUMS": {
+          "precision": 1.0,
+          "recall": 0.8,
+          "f1-score": 0.8888888888888888,
+          "support": 5.0
+        },
+        "DRIVER_CIRCUIT_WINS": {
+          "precision": 1.0,
+          "recall": 0.6,
+          "f1-score": 0.75,
+          "support": 5.0
+        },
+        "CONSTRUCTOR_RELIABILITY": {
+          "precision": 1.0,
+          "recall": 0.4,
+          "f1-score": 0.5714285714285714,
+          "support": 5.0
+        },
+        "TEAMMATE_COMPARISON": {
+          "precision": 1.0,
+          "recall": 0.8,
+          "f1-score": 0.8888888888888888,
+          "support": 5.0
+        },
+        "RACE_PODIUM": {
+          "precision": 1.0,
+          "recall": 0.2,
+          "f1-score": 0.3333333333333333,
+          "support": 5.0
+        },
+        "DRIVER_POLE_POSITIONS": {
+          "precision": 1.0,
+          "recall": 0.4,
+          "f1-score": 0.5714285714285714,
+          "support": 5.0
+        },
+        "GRID_POSITION_GAINS": {
+          "precision": 1.0,
+          "recall": 0.4,
+          "f1-score": 0.5714285714285714,
+          "support": 5.0
+        },
+        "FASTEST_PIT_STOP": {
+          "precision": 1.0,
+          "recall": 0.4,
+          "f1-score": 0.5714285714285714,
+          "support": 5.0
+        },
+        "SEASON_DRIVERS": {
+          "precision": 0.75,
+          "recall": 0.6,
+          "f1-score": 0.6666666666666666,
+          "support": 5.0
+        },
+        "PODIUM_PREDICTION": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 5.0
+        },
+        "OUT_OF_SCOPE": {
+          "precision": 1.0,
+          "recall": 0.2,
+          "f1-score": 0.3333333333333333,
+          "support": 5.0
+        }
+      },
+      "mean_latency_ms": 0.3585736004121524
+    },
+    "embedding": {
+      "n": 60,
+      "correct": 37,
+      "accuracy": 0.6166666666666667,
+      "macro_precision": 0.6687500000000001,
+      "macro_recall": 0.6166666666666667,
+      "macro_f1": 0.6001669626669627,
+      "coverage": 0.9333333333333333,
+      "clarification_rate": 0.06666666666666667,
+      "accepted_accuracy": 0.6607142857142857,
+      "wrong_classifications": 19,
+      "per_intent": {
+        "DRIVER_SEASON_PERFORMANCE": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 5.0
+        },
+        "DRIVER_SEASON_PODIUMS": {
+          "precision": 0.5,
+          "recall": 0.8,
+          "f1-score": 0.6153846153846154,
+          "support": 5.0
+        },
+        "DRIVER_CIRCUIT_WINS": {
+          "precision": 0.3333333333333333,
+          "recall": 0.2,
+          "f1-score": 0.25,
+          "support": 5.0
+        },
+        "CONSTRUCTOR_RELIABILITY": {
+          "precision": 0.8333333333333334,
+          "recall": 1.0,
+          "f1-score": 0.9090909090909091,
+          "support": 5.0
+        },
+        "TEAMMATE_COMPARISON": {
+          "precision": 0.6,
+          "recall": 0.6,
+          "f1-score": 0.6,
+          "support": 5.0
+        },
+        "RACE_PODIUM": {
+          "precision": 1.0,
+          "recall": 0.4,
+          "f1-score": 0.5714285714285714,
+          "support": 5.0
+        },
+        "DRIVER_POLE_POSITIONS": {
+          "precision": 0.5,
+          "recall": 0.4,
+          "f1-score": 0.4444444444444444,
+          "support": 5.0
+        },
+        "GRID_POSITION_GAINS": {
+          "precision": 0.8,
+          "recall": 0.8,
+          "f1-score": 0.8,
+          "support": 5.0
+        },
+        "FASTEST_PIT_STOP": {
+          "precision": 0.8333333333333334,
+          "recall": 1.0,
+          "f1-score": 0.9090909090909091,
+          "support": 5.0
+        },
+        "SEASON_DRIVERS": {
+          "precision": 0.625,
+          "recall": 1.0,
+          "f1-score": 0.7692307692307693,
+          "support": 5.0
+        },
+        "PODIUM_PREDICTION": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 5.0
+        },
+        "OUT_OF_SCOPE": {
+          "precision": 1.0,
+          "recall": 0.2,
+          "f1-score": 0.3333333333333333,
+          "support": 5.0
+        }
+      },
+      "mean_latency_ms": 8.01680838315709
+    }
+  }
+}

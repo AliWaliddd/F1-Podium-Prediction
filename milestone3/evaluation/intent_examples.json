@@ -1,0 +1,98 @@
+{
+  "DRIVER_SEASON_PERFORMANCE": [
+    "What was Sebastian Vettel's Grand Prix points total in 2011?",
+    "Give me Jenson Button's season wins for 2009.",
+    "How many championship points did Fernando Alonso earn from Grands Prix in 2010?",
+    "Show the points and victories of Max Verstappen during 2023.",
+    "What was the total number of races won by Lewis Hamilton in 2017?",
+    "Summarize Nico Rosberg's race points and victories in 2016."
+  ],
+  "DRIVER_SEASON_PODIUMS": [
+    "Give me the number of top-three race results for George Russell in 2022.",
+    "How often did Carlos Sainz stand on the podium during 2023?",
+    "Show me Oscar Piastri's podium tally for the 2024 season.",
+    "Count the races in which Kimi Raikkonen placed in the first three in 2007.",
+    "What is Daniel Ricciardo's total of podium finishes for 2016?",
+    "During 2019, how frequently did Valtteri Bottas finish among the top three?"
+  ],
+  "DRIVER_CIRCUIT_WINS": [
+    "What is Michael Schumacher's victory count at the Hockenheim circuit?",
+    "How often did Ayrton Senna take first place at Monaco before 1994?",
+    "Give me Fernando Alonso's number of wins at the Barcelona track since 2000.",
+    "Count Lewis Hamilton's victories at the Hungaroring from 2007 through 2020.",
+    "How many races has Max Verstappen won at the Red Bull Ring?",
+    "Show Alain Prost's total wins at Silverstone between 1980 and 1993."
+  ],
+  "CONSTRUCTOR_RELIABILITY": [
+    "What fraction of Ferrari race entries were classified finishes during 2010-2015?",
+    "Give me the reliability rate of McLaren from 1998 through 2004.",
+    "How consistently did Renault register classified finishes between 2005 and 2008?",
+    "Calculate the race completion percentage for Sauber in 2012.",
+    "Show the proportion of classified race entries for Haas across 2016 to 2019.",
+    "What was the classified-finish reliability of Lotus between 2012 and 2015?"
+  ],
+  "TEAMMATE_COMPARISON": [
+    "In shared races for Ferrari, did Felipe Massa or Kimi Raikkonen finish higher more often?",
+    "Compare Lewis Hamilton and Nico Rosberg when they drove for the same team.",
+    "How many teammate head-to-head races did Sebastian Vettel win against Mark Webber?",
+    "Which teammate outfinished the other more frequently, Charles Leclerc or Carlos Sainz?",
+    "When Jenson Button and Lewis Hamilton raced for McLaren, who beat whom more times?",
+    "Give me a head-to-head finishing record for Max Verstappen and Sergio Perez at Red Bull."
+  ],
+  "RACE_PODIUM": [
+    "Name the three podium finishers of the 2008 Brazilian Grand Prix.",
+    "Who took victory in the 2016 Spanish GP?",
+    "Give me the finishing podium lineup at the 2022 British Grand Prix.",
+    "Which drivers occupied first, second and third at the 2010 Abu Dhabi GP?",
+    "Who was the race winner at the 2019 Belgian Grand Prix?",
+    "Show the top three finishers of the 2023 Las Vegas Grand Prix."
+  ],
+  "DRIVER_POLE_POSITIONS": [
+    "What was Sebastian Vettel's qualifying pole tally for 2011?",
+    "Count the times Mika Hakkinen was first in qualifying in 1999.",
+    "How many poles did Max Verstappen claim during 2023?",
+    "Give me George Russell's total number of pole positions in 2022.",
+    "How often was Fernando Alonso fastest in qualifying in 2006?",
+    "Show Jenson Button's qualifying-first count for the 2009 season."
+  ],
+  "GRID_POSITION_GAINS": [
+    "Which racer climbed the most places between starting grid and finish in the 2022 Belgian GP?",
+    "Identify the biggest position improvement from grid to finish at the 2019 German Grand Prix.",
+    "Who recovered the largest number of starting positions in the 2023 Dutch GP?",
+    "Show the driver with the greatest grid-to-finish gain in the 2021 Russian Grand Prix.",
+    "Which competitor moved up the most places from the grid in the 2020 Turkish Grand Prix?",
+    "Find the largest positive difference between grid and finishing position at the 2018 Chinese GP."
+  ],
+  "FASTEST_PIT_STOP": [
+    "Give me the minimum recorded pit stop duration for the 2022 Hungarian GP.",
+    "Which driver made the shortest pit-lane stop in the 2021 Portuguese Grand Prix?",
+    "Find the quickest recorded pit stop during the 2018 Australian GP.",
+    "Who recorded the least time for a pit stop at the 2024 Japanese Grand Prix?",
+    "Show the fastest individual stop in the pits during the 2019 French GP.",
+    "What was the shortest measured pit stop in the 2017 Austrian Grand Prix?"
+  ],
+  "SEASON_DRIVERS": [
+    "Give me the roster of drivers who entered a Grand Prix during 1988.",
+    "Name everyone who participated in the 2015 Formula One season.",
+    "Show all the drivers with race entries in 1976.",
+    "Who competed as a driver at any Grand Prix in the 1994 season?",
+    "List the racing participants for the 2011 championship year.",
+    "Which racers appeared in the Grand Prix results in 1967?"
+  ],
+  "PODIUM_PREDICTION": [
+    "Estimate the probability of a podium for Charles Leclerc at the 2023 Singapore Grand Prix.",
+    "Forecast whether Oscar Piastri will finish among the top three in the 2024 British GP.",
+    "Predict Fernando Alonso's podium outcome for the 2023 Monaco GP starting from grid 2.",
+    "What are George Russell's odds of a podium from grid position 5 in the 2024 Bahrain GP?",
+    "Can Carlos Sainz finish in the top three at the 2022 Italian Grand Prix?",
+    "Run a podium prediction for Lando Norris at the 2024 Dutch GP."
+  ],
+  "OUT_OF_SCOPE": [
+    "How much is Charles Leclerc paid in annual salary?",
+    "Give me a recipe for chocolate cake.",
+    "What was the fastest lap time in the 2023 Spanish Grand Prix?",
+    "What are the ticket prices for the British Grand Prix?",
+    "Who is the prime minister of Canada?",
+    "Tell me the engine specifications of the Ferrari F1 car."
+  ]
+}
