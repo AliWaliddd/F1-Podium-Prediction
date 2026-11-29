@@ -1,0 +1,37 @@
+id,question,intent
+DEV-001,Find the biggest climb from starting position to race result at the 2022 Italian GP.,GRID_POSITION_GAINS
+DEV-002,"Using a starting grid of 4, estimate whether Sergio Pérez can make the podium at the 2023 Saudi Arabian GP.",PODIUM_PREDICTION
+DEV-003,Which racers stood on the podium in the 2012 European GP?,RACE_PODIUM
+DEV-004,"At the 2016 British Grand Prix, which recorded visit to the pits took the least time?",FASTEST_PIT_STOP
+DEV-005,"For the 2023 season, give Williams' race finish rate.",CONSTRUCTOR_RELIABILITY
+DEV-006,What ingredients go into a traditional lasagna?,OUT_OF_SCOPE
+DEV-007,"From 2000 to 2003, what share of Jaguar entries reached a classified finish?",CONSTRUCTOR_RELIABILITY
+DEV-008,Which driver made up the most positions relative to the grid in the 2009 Australian GP?,GRID_POSITION_GAINS
+DEV-009,"Before the start of the 2021 Abu Dhabi Grand Prix, would Carlos Sainz make the podium?",PODIUM_PREDICTION
+DEV-010,"For 2008, return Robert Kubica's wins and GP points.",DRIVER_SEASON_PERFORMANCE
+DEV-011,"At Williams, compare the shared-race finishing record of Ralf Schumacher against Juan Pablo Montoya.",TEAMMATE_COMPARISON
+DEV-012,"Across the 2014 championship, what did Daniel Ricciardo accumulate in race points?",DRIVER_SEASON_PERFORMANCE
+DEV-013,Who performed the quickest pit stop of the 2014 Singapore Grand Prix?,FASTEST_PIT_STOP
+DEV-014,"At the 2016 Brazilian Grand Prix, who improved on their starting slot by the most places?",GRID_POSITION_GAINS
+DEV-015,I'd like the 2008 podium record of Robert Kubica.,DRIVER_SEASON_PODIUMS
+DEV-016,"At the 1996 Monaco Grand Prix, tell me the name of the victorious driver.",RACE_PODIUM
+DEV-017,How frequently did Charles Leclerc qualify on pole throughout 2019?,DRIVER_POLE_POSITIONS
+DEV-018,Find the smallest individual pit stop duration at the 2023 Belgian GP.,FASTEST_PIT_STOP
+DEV-019,"In 2014, on how many occasions was Daniel Ricciardo among the first three finishers?",DRIVER_SEASON_PODIUMS
+DEV-020,I'd like a pre-race forecast for Esteban Ocon's chances of a top-three result in Monaco 2022.,PODIUM_PREDICTION
+DEV-021,"During 2004, what was Michael Schumacher's pole count?",DRIVER_POLE_POSITIONS
+DEV-022,Who came out ahead more times as teammates at Ferrari: Michael Schumacher or Rubens Barrichello?,TEAMMATE_COMPARISON
+DEV-023,"Between 2015 and 2018, count Nico Rosberg's wins at the Red Bull Ring.",DRIVER_CIRCUIT_WINS
+DEV-024,How many times did Nelson Piquet triumph at Monza prior to 1990?,DRIVER_CIRCUIT_WINS
+DEV-025,How much money does an annual pass to the Monaco paddock cost?,OUT_OF_SCOPE
+DEV-026,Which Formula 1 driver has the largest social media following?,OUT_OF_SCOPE
+DEV-027,Who took part as drivers in at least one race during 1965?,SEASON_DRIVERS
+DEV-028,"When Alain Prost and Ayrton Senna shared a team, which of them finished in front more frequently?",TEAMMATE_COMPARISON
+DEV-029,Which competitors raced in Formula One during the 1982 season?,SEASON_DRIVERS
+DEV-030,"At Suzuka, tally Mika Häkkinen's victories over his career.",DRIVER_CIRCUIT_WINS
+DEV-031,"Give the first, second and third finishers at the 2005 Japanese Grand Prix.",RACE_PODIUM
+DEV-032,"Between 2009 and 2011, how dependable was Force India in terms of classified results?",CONSTRUCTOR_RELIABILITY
+DEV-033,Return the complete driver entry roster for the 2002 campaign.,SEASON_DRIVERS
+DEV-034,"For 2003, give the number of times Juan Pablo Montoya topped qualifying.",DRIVER_POLE_POSITIONS
+DEV-035,Total up Felipe Massa's top-3 finishes for 2006.,DRIVER_SEASON_PODIUMS
+DEV-036,How many victories did Damon Hill rack up over 1996?,DRIVER_SEASON_PERFORMANCE

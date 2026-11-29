@@ -1,0 +1,19 @@
+# Data processing
+numpy
+pandas
+
+# Neural intent classification
+torch
+sentence-transformers
+
+# Classification evaluation
+scikit-learn
+
+# Entity extraction and fuzzy matching
+rapidfuzz
+
+# Visualization
+matplotlib
+
+# Automated testing
+pytest

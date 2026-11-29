@@ -1,0 +1,61 @@
+id,question,intent
+TEST-001,Assess the likelihood of Alex Albon finishing in the first three at the 2023 Canadian Grand Prix.,PODIUM_PREDICTION
+TEST-002,I want the number of Damon Hill victories at Silverstone through 1996.,DRIVER_CIRCUIT_WINS
+TEST-003,"For the 2022 Hungarian Grand Prix, forecast a podium or non-podium finish for Max Verstappen.",PODIUM_PREDICTION
+TEST-004,"For 2024, what percentage of Alpine entries ended with a classified result?",CONSTRUCTOR_RELIABILITY
+TEST-005,"Across 2007, how often did Felipe Massa set the fastest qualifying position?",DRIVER_POLE_POSITIONS
+TEST-006,Give me a pre-race podium probability for Pierre Gasly at the 2020 Italian GP.,PODIUM_PREDICTION
+TEST-007,Enumerate the drivers who took part in the 2004 Formula 1 season.,SEASON_DRIVERS
+TEST-008,"At the 2011 Canadian Grand Prix, which driver had the biggest gain between their start and their finishing rank?",GRID_POSITION_GAINS
+TEST-009,"At the Shanghai circuit, how often did Fernando Alonso finish first?",DRIVER_CIRCUIT_WINS
+TEST-010,"In the 2020 Styrian GP, what is the lowest recorded pit stop time?",FASTEST_PIT_STOP
+TEST-011,How many times did Nigel Mansell take the chequered flag in first during 1992?,DRIVER_SEASON_PERFORMANCE
+TEST-012,What is the career total of Nigel Mansell's wins at Brands Hatch?,DRIVER_CIRCUIT_WINS
+TEST-013,"As a fraction of all its entries, how often was Toyota classified from 2002 to 2009?",CONSTRUCTOR_RELIABILITY
+TEST-014,Did Giancarlo Fisichella collect many podiums in 2005? Give the count.,DRIVER_SEASON_PODIUMS
+TEST-015,Count Felipe Massa's first-place finishes at Istanbul Park after 2005.,DRIVER_CIRCUIT_WINS
+TEST-016,Identify the winning driver of the 2021 Azerbaijan Grand Prix.,RACE_PODIUM
+TEST-017,"Across 2011–2019, how many Monaco circuit races did Sebastian Vettel win?",DRIVER_CIRCUIT_WINS
+TEST-018,Which racing drivers are represented in the results for the year 1971?,SEASON_DRIVERS
+TEST-019,Who advanced the furthest compared with their starting grid spot in the 2024 Emilia Romagna GP?,GRID_POSITION_GAINS
+TEST-020,Add up the Grand Prix points scored by Sergio Pérez throughout 2022.,DRIVER_SEASON_PERFORMANCE
+TEST-021,"In events where they were on the same team, who beat whom more often: Fernando Alonso and Esteban Ocon?",TEAMMATE_COMPARISON
+TEST-022,Return Lewis Hamilton's total of first-place qualifying results for the 2020 season.,DRIVER_POLE_POSITIONS
+TEST-023,"For their races as teammates, was Kimi Räikkönen or Felipe Massa more often the higher finisher?",TEAMMATE_COMPARISON
+TEST-024,"Between 2010 and 2012 at McLaren, show the finishing head-to-head for Jenson Button versus Lewis Hamilton.",TEAMMATE_COMPARISON
+TEST-025,Find the cheapest hotel room near the circuit in Bahrain.,OUT_OF_SCOPE
+TEST-026,Return the quickest stop in the pits from the 2013 Bahrain Grand Prix.,FASTEST_PIT_STOP
+TEST-027,"For 2017, return the number of podium appearances by Sebastian Vettel.",DRIVER_SEASON_PODIUMS
+TEST-028,Who were the three medal-position finishers in the 1997 Hungarian GP?,RACE_PODIUM
+TEST-029,Calculate the classified completion ratio for Brawn in 2009.,CONSTRUCTOR_RELIABILITY
+TEST-030,How frequently did Rubens Barrichello end a GP in the first three in 2002?,DRIVER_SEASON_PODIUMS
+TEST-031,Which driver's pit stop clocked the shortest duration in the 2021 Mexico City GP?,FASTEST_PIT_STOP
+TEST-032,Report Jordan's reliability across the 1998–2001 period.,CONSTRUCTOR_RELIABILITY
+TEST-033,How much did the rights to televise Formula 1 sell for?,OUT_OF_SCOPE
+TEST-034,"In the 2015 United States Grand Prix, who made the greatest upward move from the grid to the final result?",GRID_POSITION_GAINS
+TEST-035,Find the largest number of places gained from starting position to finish at the 2017 Azerbaijan Grand Prix.,GRID_POSITION_GAINS
+TEST-036,"Starting P2 in the 2024 Australian GP, can Charles Leclerc get a podium?",PODIUM_PREDICTION
+TEST-037,"Return the names in finishing positions 1, 2 and 3 at the 2020 Sakhir Grand Prix.",RACE_PODIUM
+TEST-038,"At the 2015 Malaysian Grand Prix, give the minimum recorded time spent on a single pit stop.",FASTEST_PIT_STOP
+TEST-039,"While racing together for Red Bull, how many times did Daniel Ricciardo place higher than Max Verstappen and vice versa?",TEAMMATE_COMPARISON
+TEST-040,"Add up the races where Jenson Button finished P1, P2 or P3 in 2010.",DRIVER_SEASON_PODIUMS
+TEST-041,"In 2013, how many Saturdays did Nico Rosberg take pole position in qualifying?",DRIVER_POLE_POSITIONS
+TEST-042,"In the 2005 campaign, how many races ended with Kimi Räikkönen in first place?",DRIVER_SEASON_PERFORMANCE
+TEST-043,Compare the number of shared races and higher finishes for Nico Hülkenberg and Kevin Magnussen at Haas.,TEAMMATE_COMPARISON
+TEST-044,"During the 1998 campaign, how many podium ceremonies included David Coulthard?",DRIVER_SEASON_PODIUMS
+TEST-045,Who was on the Grand Prix entry lists over the course of 1991?,SEASON_DRIVERS
+TEST-046,Give me both the win tally and points haul for Jacques Villeneuve in 1997.,DRIVER_SEASON_PERFORMANCE
+TEST-047,"If Lando Norris starts from grid 6 at the 2023 Austrian Grand Prix, will he be on the podium?",PODIUM_PREDICTION
+TEST-048,Add up qualifying sessions in which Daniel Ricciardo ranked first in 2018.,DRIVER_POLE_POSITIONS
+TEST-049,I'd like the podium trio for the 2014 Canadian GP.,RACE_PODIUM
+TEST-050,What did Valtteri Bottas collect in Grand Prix points over the course of 2020?,DRIVER_SEASON_PERFORMANCE
+TEST-051,Give the full list of drivers in the 2013 championship season.,SEASON_DRIVERS
+TEST-052,Identify the driver and duration for the speediest pit stop of the 2024 Canadian Grand Prix.,FASTEST_PIT_STOP
+TEST-053,Can you explain how photosynthesis works?,OUT_OF_SCOPE
+TEST-054,Who crossed the finish line first at the 2009 Malaysian Grand Prix?,RACE_PODIUM
+TEST-055,What was the number of qualifying poles credited to Mark Webber in 2010?,DRIVER_POLE_POSITIONS
+TEST-056,"From 2017 through 2020, how frequently did Toro Rosso complete races with a classified finish?",CONSTRUCTOR_RELIABILITY
+TEST-057,Which competitor's finishing place improved most over their grid slot at the 2020 Italian GP?,GRID_POSITION_GAINS
+TEST-058,What was the weather at the start of the 2016 Monaco Grand Prix?,OUT_OF_SCOPE
+TEST-059,Which driver had the most Instagram followers in 2024?,OUT_OF_SCOPE
+TEST-060,I need the names of every driver with a race entry during 1958.,SEASON_DRIVERS
